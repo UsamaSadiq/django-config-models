@@ -93,7 +93,10 @@ some other strategy, depending on the cache configuration.
 You can specify the cache timeout in each ``ConfigurationModel`` by setting the ``cache_timeout`` property.
 
 You can change the name of the cache key used by the ``ConfigurationModel`` by overriding
-the ``cache_key_name`` function.
+the ``cache_key_name`` function. The default key includes the model's app label as well as
+its class name, so two models with the same class name in different apps never share a cache
+entry. An override should call ``super().cache_key_name()`` or include ``cls._meta.label`` to
+keep that guarantee.
 
 Extension
 ---------
