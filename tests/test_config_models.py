@@ -9,6 +9,8 @@ from edx_django_utils.cache.utils import CachedResponse
 from example.models import (ExampleConfig, ExampleKeyedConfig,
                             ManyToManyExampleConfig)
 from freezegun import freeze_time
+from namesake.models import ExampleConfig as NamesakeConfig
+from namesake.models import ExampleKeyedConfig as NamesakeKeyedConfig
 from rest_framework.test import APIRequestFactory
 
 from config_models.views import ConfigurationModelCurrentAPIView
@@ -30,7 +32,7 @@ class ConfigurationModelTests(CacheIsolationTestCase):
     def test_cache_key_name(self):
         self.assertEqual(
             ExampleConfig.cache_key_name(),
-            'configuration/ExampleConfig/current'
+            'configuration/example.ExampleConfig/current'
         )
 
     def test_no_config_empty_cache(self):
@@ -192,7 +194,7 @@ class KeyedConfigurationModelTests(CacheIsolationTestCase):
     def test_cache_key_name(self, left, right):
         self.assertEqual(
             ExampleKeyedConfig.cache_key_name(left, right, self.user),
-            f'configuration/ExampleKeyedConfig/current/{left},{right},{self.user}'
+            f'configuration/example.ExampleKeyedConfig/current/{left},{right},{self.user}'
         )
 
     @ddt.data(
@@ -204,7 +206,7 @@ class KeyedConfigurationModelTests(CacheIsolationTestCase):
     def test_key_values_cache_key_name(self, args, expected_key):
         self.assertEqual(
             ExampleKeyedConfig.key_values_cache_key_name(*args),
-            f'configuration/ExampleKeyedConfig/key_values/{expected_key}')
+            f'configuration/example.ExampleKeyedConfig/key_values/{expected_key}')
 
     @ddt.data(('a', 'b'), ('c', 'd'))
     @ddt.unpack
@@ -401,6 +403,50 @@ class KeyedConfigurationModelTests(CacheIsolationTestCase):
         )
 
         self.assertFalse(ExampleKeyedConfig.equal_to_current({"user": self.user}))
+
+
+class SameClassNameTests(CacheIsolationTestCase):
+    """
+    Models with the same class name in different apps must not share cache entries.
+    """
+
+    def setUp(self):
+        super().setUp()
+        self.user = User()
+        self.user.save()
+
+    def test_current_returns_each_models_own_row(self):
+        ExampleConfig(string_field='example', changed_by=self.user).save()
+        NamesakeConfig(string_field='namesake', changed_by=self.user).save()
+
+        example = ExampleConfig.current()
+        namesake = NamesakeConfig.current()
+
+        self.assertIsInstance(example, ExampleConfig)
+        self.assertEqual(example.string_field, 'example')
+        self.assertIsInstance(namesake, NamesakeConfig)
+        self.assertEqual(namesake.string_field, 'namesake')
+
+    def test_current_does_not_return_other_models_empty_instance(self):
+        NamesakeConfig(string_field='namesake', changed_by=self.user).save()
+
+        ExampleConfig.current()
+
+        self.assertEqual(NamesakeConfig.current().string_field, 'namesake')
+
+    def test_keyed_current_returns_each_models_own_row(self):
+        ExampleKeyedConfig(left='l', right='r', user=self.user, string_field='example', changed_by=self.user).save()
+        NamesakeKeyedConfig(left='l', right='r', user=self.user, string_field='namesake', changed_by=self.user).save()
+
+        self.assertEqual(ExampleKeyedConfig.current('l', 'r', self.user).string_field, 'example')
+        self.assertEqual(NamesakeKeyedConfig.current('l', 'r', self.user).string_field, 'namesake')
+
+    def test_key_values_returns_each_models_own_keys(self):
+        ExampleKeyedConfig(left='example_left', right='r', user=self.user, changed_by=self.user).save()
+        NamesakeKeyedConfig(left='namesake_left', right='r', user=self.user, changed_by=self.user).save()
+
+        self.assertEqual(set(ExampleKeyedConfig.key_values('left', flat=True)), {'example_left'})
+        self.assertEqual(set(NamesakeKeyedConfig.key_values('left', flat=True)), {'namesake_left'})
 
 
 @ddt.ddt

@@ -32,6 +32,7 @@ INSTALLED_APPS = (
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'example.apps.ExampleConfig',
+    'namesake.apps.NamesakeConfig',
     'config_models',
     'tests',
     'release_util'
