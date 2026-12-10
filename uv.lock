@@ -5,6 +5,21 @@ conflicts = [[
     { package = "django-config-models", group = "django60" },
     { package = "django-config-models", group = "test" },
 ], [
+    { package = "django-config-models", group = "django61" },
+    { package = "django-config-models", group = "test" },
+], [
+    { package = "django-config-models", group = "django60" },
+    { package = "django-config-models", group = "django61" },
+], [
+    { package = "django-config-models", group = "dev" },
+    { package = "django-config-models", group = "django61" },
+], [
+    { package = "django-config-models", group = "django61" },
+    { package = "django-config-models", group = "doc" },
+], [
+    { package = "django-config-models", group = "django61" },
+    { package = "django-config-models", group = "quality" },
+], [
     { package = "django-config-models", group = "django60" },
     { package = "django-config-models", group = "doc" },
 ], [
@@ -122,7 +137,7 @@ name = "cffi"
 version = "2.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "pycparser", marker = "implementation_name != 'PyPy' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
+    { name = "pycparser", marker = "implementation_name != 'PyPy' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/eb/56/b1ba7935a17738ae8453301356628e8147c79dbb825bcbc73dc7401f9846/cffi-2.0.0.tar.gz", hash = "sha256:44d1b5909021139fe36001ae048dbdde8214afa20200eda0f64c068cac5d5529", size = 523588, upload-time = "2025-09-08T23:24:04.541Z" }
 wheels = [
@@ -252,7 +267,7 @@ name = "click"
 version = "8.3.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
+    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/bb/63/f9e1ea081ce35720d8b92acde70daaedace594dc93b693c869e0d5910718/click-8.3.3.tar.gz", hash = "sha256:398329ad4837b2ff7cbe1dd166a4c0f8900c3ca3a218de04466f38f6497f18a2", size = 328061, upload-time = "2026-04-22T15:11:27.506Z" }
 wheels = [
@@ -465,9 +480,9 @@ name = "django"
 version = "5.2.14"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "asgiref", marker = "extra == 'group-20-django-config-models-dev' or extra != 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
-    { name = "sqlparse", marker = "extra == 'group-20-django-config-models-dev' or extra != 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
-    { name = "tzdata", marker = "(sys_platform == 'win32' and extra == 'group-20-django-config-models-dev') or (sys_platform == 'win32' and extra != 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
+    { name = "asgiref", marker = "extra == 'group-20-django-config-models-dev' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test') or (extra != 'group-20-django-config-models-django60' and extra != 'group-20-django-config-models-django61')" },
+    { name = "sqlparse", marker = "extra == 'group-20-django-config-models-dev' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test') or (extra != 'group-20-django-config-models-django60' and extra != 'group-20-django-config-models-django61')" },
+    { name = "tzdata", marker = "(sys_platform == 'win32' and extra == 'group-20-django-config-models-dev') or (sys_platform == 'win32' and extra != 'group-20-django-config-models-django60' and extra != 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/65/95/95f7faa0950867afaa0bef2460c6263afd6a2c78cc9434046ed28160b015/django-5.2.14.tar.gz", hash = "sha256:58a63ba841662e5c686b57ba1fec52ddd68c0b93bd96ac3029d55728f00bf8a2", size = 10895118, upload-time = "2026-05-05T13:57:31.104Z" }
 wheels = [
@@ -479,9 +494,9 @@ name = "django"
 version = "6.0.11"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "asgiref", marker = "extra == 'group-20-django-config-models-django60'" },
-    { name = "sqlparse", marker = "extra == 'group-20-django-config-models-django60'" },
-    { name = "tzdata", marker = "(sys_platform == 'win32' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
+    { name = "asgiref", marker = "extra == 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
+    { name = "sqlparse", marker = "extra == 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
+    { name = "tzdata", marker = "(sys_platform == 'win32' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/23/db/6a03c235af2b298c5b3c56932629813e42170da8849132bda9938a392d37/django-6.0.11.tar.gz", hash = "sha256:54959d52de552eca94266c7d1ca5eff780245457432b0e8c4b26d43637bbc04e", size = 11021200, upload-time = "2026-12-02T12:54:49.499Z" }
 wheels = [
@@ -489,11 +504,26 @@ wheels = [
 ]
 
 [[package]]
+name = "django"
+version = "6.1.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "asgiref", marker = "extra == 'group-20-django-config-models-django61' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
+    { name = "sqlparse", marker = "extra == 'group-20-django-config-models-django61' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
+    { name = "tzdata", marker = "(sys_platform == 'win32' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/24/ee/343918ea09635e6971a2ade48e3d5faf44a2fc26d5b2afc83aa818b66ecd/django-6.1.4.tar.gz", hash = "sha256:15426d60693e8d1cdeb73cbbb776a2222a6953cf9e16de32e303bd9581e3cbef", size = 11335413, upload-time = "2026-12-02T12:54:18.173Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/5e/fa/9d178231a76bcfbf70335e39dabdb7ab78ab31ed8b88592c2e984fc7f506/django-6.1.4-py3-none-any.whl", hash = "sha256:941282c664a01ab88c5d895c53ddcd30bb171df880a8f21cae526823ee6ce57b", size = 8440762, upload-time = "2026-12-02T12:54:11.868Z" },
+]
+
+[[package]]
 name = "django-config-models"
 source = { editable = "." }
 dependencies = [
-    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or extra != 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
-    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60'" },
+    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test') or (extra != 'group-20-django-config-models-django60' and extra != 'group-20-django-config-models-django61')" },
+    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
+    { name = "django", version = "6.1.4", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django61' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
     { name = "djangorestframework" },
     { name = "edx-django-utils" },
 ]
@@ -525,6 +555,14 @@ dev = [
 django60 = [
     { name = "ddt" },
     { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" } },
+    { name = "edx-django-release-util" },
+    { name = "freezegun" },
+    { name = "pytest-cov" },
+    { name = "pytest-django" },
+]
+django61 = [
+    { name = "ddt" },
+    { name = "django", version = "6.1.4", source = { registry = "https://pypi.org/simple" } },
     { name = "edx-django-release-util" },
     { name = "freezegun" },
     { name = "pytest-cov" },
@@ -609,6 +647,14 @@ django60 = [
     { name = "pytest-cov" },
     { name = "pytest-django" },
 ]
+django61 = [
+    { name = "ddt" },
+    { name = "django", specifier = ">=6.1,<6.2" },
+    { name = "edx-django-release-util" },
+    { name = "freezegun" },
+    { name = "pytest-cov" },
+    { name = "pytest-django" },
+]
 doc = [
     { name = "build" },
     { name = "ddt" },
@@ -654,8 +700,9 @@ name = "django-crum"
 version = "0.7.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or extra != 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
-    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60'" },
+    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test') or (extra != 'group-20-django-config-models-django60' and extra != 'group-20-django-config-models-django61')" },
+    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
+    { name = "django", version = "6.1.4", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django61' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/34/1d/c56588f67130aeef8828e47535e8551337d2ae02f91f1414da61bc5e49fb/django-crum-0.7.9.tar.gz", hash = "sha256:65e9bc0f070a663fafc4d9e357f45fd4e6f01838b20a9e2fb7670f5706754288", size = 5168, upload-time = "2020-11-10T17:15:35.124Z" }
 wheels = [
@@ -667,8 +714,9 @@ name = "django-waffle"
 version = "5.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or extra != 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
-    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60'" },
+    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test') or (extra != 'group-20-django-config-models-django60' and extra != 'group-20-django-config-models-django61')" },
+    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
+    { name = "django", version = "6.1.4", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django61' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/22/e1/6f533da0d4ac89f427dfd9410e39bfc14ae3a23335ecd549d76be4b2a834/django_waffle-5.0.0.tar.gz", hash = "sha256:62f9d00eedf68dafb82657beab56e601bddedc1ea1ccfef91d83df8658708509", size = 37761, upload-time = "2025-06-12T07:38:54.895Z" }
 wheels = [
@@ -677,15 +725,16 @@ wheels = [
 
 [[package]]
 name = "djangorestframework"
-version = "3.17.1"
+version = "3.18.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or extra != 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
-    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60'" },
+    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test') or (extra != 'group-20-django-config-models-django60' and extra != 'group-20-django-config-models-django61')" },
+    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
+    { name = "django", version = "6.1.4", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django61' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ca/d7/c016e69fac19ff8afdc89db9d31d9ae43ae031e4d1993b20aca179b8301a/djangorestframework-3.17.1.tar.gz", hash = "sha256:a6def5f447fe78ff853bff1d47a3c59bf38f5434b031780b351b0c73a62db1a5", size = 905742, upload-time = "2026-03-24T16:58:33.705Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8d/b2/1cee76b188301f7d03169ca77fab2b3d3ec5d01b3469189f944af2d7f11a/djangorestframework-3.18.3.tar.gz", hash = "sha256:446a9b352e7eff630421ab3f2328bd2401b109a9470afa4a31189994911ed030", size = 923563, upload-time = "2026-10-06T21:33:51.521Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5a/e1/2c516bdc83652b1a60c6119366ac2c0607b479ed05cd6093f916ca8928f8/djangorestframework-3.17.1-py3-none-any.whl", hash = "sha256:c3c74dd3e83a5a3efc37b3c18d92bd6f86a6791c7b7d4dff62bb068500e76457", size = 898844, upload-time = "2026-03-24T16:58:31.845Z" },
+    { url = "https://files.pythonhosted.org/packages/c4/dd/de5f4543765bec94e036a5e9593a42f8fa7efec8de78eb56b9ca834385f3/djangorestframework-3.18.3-py3-none-any.whl", hash = "sha256:8544bb674846731b1e3c9b309236ee1dc412905a0aa725be2ec193ca950a7d12", size = 903986, upload-time = "2026-10-06T21:33:49.917Z" },
 ]
 
 [[package]]
@@ -702,8 +751,9 @@ name = "edx-django-release-util"
 version = "1.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or extra != 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
-    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60'" },
+    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test') or (extra != 'group-20-django-config-models-django60' and extra != 'group-20-django-config-models-django61')" },
+    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
+    { name = "django", version = "6.1.4", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django61' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
     { name = "pyyaml" },
     { name = "six" },
 ]
@@ -718,8 +768,9 @@ version = "8.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
-    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or extra != 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
-    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60'" },
+    { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-dev' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test') or (extra != 'group-20-django-config-models-django60' and extra != 'group-20-django-config-models-django61')" },
+    { name = "django", version = "6.0.11", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
+    { name = "django", version = "6.1.4", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-20-django-config-models-django61' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
     { name = "django-crum" },
     { name = "django-waffle" },
     { name = "psutil" },
@@ -737,7 +788,7 @@ version = "2.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django", version = "5.2.14", source = { registry = "https://pypi.org/simple" } },
-    { name = "lxml", extra = ["html-clean"], marker = "extra == 'group-20-django-config-models-dev' or extra != 'group-20-django-config-models-django60' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
+    { name = "lxml", extra = ["html-clean"], marker = "extra == 'group-20-django-config-models-dev' or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test') or (extra != 'group-20-django-config-models-django60' and extra != 'group-20-django-config-models-django61')" },
     { name = "path" },
     { name = "polib" },
     { name = "pyyaml" },
@@ -1327,7 +1378,7 @@ name = "pynacl"
 version = "1.6.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cffi", marker = "platform_python_implementation != 'PyPy' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
+    { name = "cffi", marker = "platform_python_implementation != 'PyPy' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d9/9a/4019b524b03a13438637b11538c82781a5eda427394380381af8f04f467a/pynacl-1.6.2.tar.gz", hash = "sha256:018494d6d696ae03c7e656e5e74cdfd8ea1326962cc401bcf018f1ed8436811c", size = 3511692, upload-time = "2026-01-01T17:48:10.851Z" }
 wheels = [
@@ -1383,7 +1434,7 @@ name = "pytest"
 version = "9.0.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test')" },
+    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django60') or (extra == 'group-20-django-config-models-dev' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-django61') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django60' and extra == 'group-20-django-config-models-test') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-doc') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-quality') or (extra == 'group-20-django-config-models-django61' and extra == 'group-20-django-config-models-test')" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },

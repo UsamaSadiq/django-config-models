@@ -20,6 +20,7 @@ classifiers = [
     'Framework :: Django',
     'Framework :: Django :: 5.2',
     'Framework :: Django :: 6.0',
+    'Framework :: Django :: 6.1',
     'Intended Audience :: Developers',
     'Natural Language :: English',
     'Programming Language :: Python :: 3',
@@ -53,6 +54,10 @@ test = [
 django60 = [
     {include-group = "test-base"},
     "Django>=6.0,<6.1",
+]
+django61 = [
+    {include-group = "test-base"},
+    "Django>=6.1,<6.2",
 ]
 quality = [
     {include-group = "test"},
@@ -114,6 +119,8 @@ fallback_version = "0.0.0.dev0"
 [tool.uv]
 conflicts = [
     [{group = "test"}, {group = "django60"}],
+    [{group = "test"}, {group = "django61"}],
+    [{group = "django60"}, {group = "django61"}],
 ]
 constraint-dependencies = [
     "Django<7.0",
