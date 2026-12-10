@@ -13,3 +13,4 @@ class ExampleConfig(AppConfig):
     """
 
     name = 'example'
+    default_auto_field = 'django.db.models.AutoField'

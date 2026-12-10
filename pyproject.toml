@@ -19,6 +19,7 @@ classifiers = [
     'Development Status :: 3 - Alpha',
     'Framework :: Django',
     'Framework :: Django :: 5.2',
+    'Framework :: Django :: 6.0',
     'Intended Audience :: Developers',
     'Natural Language :: English',
     'Programming Language :: Python :: 3',
@@ -38,13 +39,20 @@ Homepage = "https://github.com/openedx/django-config-models"
 Repository = "https://github.com/openedx/django-config-models"
 
 [dependency-groups]
-test = [
+test-base = [
     "pytest-cov",
     "pytest-django",
     "ddt",
     "freezegun",
     "edx-django-release-util",
+]
+test = [
+    {include-group = "test-base"},
     "Django>=5.2,<6.0",
+]
+django60 = [
+    {include-group = "test-base"},
+    "Django>=6.0,<6.1",
 ]
 quality = [
     {include-group = "test"},
@@ -104,8 +112,11 @@ local_scheme = 'no-local-version'
 fallback_version = "0.0.0.dev0"
 
 [tool.uv]
+conflicts = [
+    [{group = "test"}, {group = "django60"}],
+]
 constraint-dependencies = [
-    "Django<6.0",
+    "Django<7.0",
     "elasticsearch<7.14.0",
     "social-auth-app-django<6.0.0",
     "social-auth-core<5.0.0",
@@ -113,7 +124,9 @@ constraint-dependencies = [
 ]
 
 [tool.edx_lint]
-uv_constraints = []
+uv_constraints = [
+    "Django<7.0",
+]
 
 [tool.coverage.run]
 branch = true
